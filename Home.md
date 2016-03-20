@@ -1,2 +1,2 @@
 Welcome to the Newton-Raphson wiki!
-![](http://i.imgur.com/42zLGgw.png)
+![](https://github.com/zirbruno/Newton-Raphson/blob/master/prog.png)
